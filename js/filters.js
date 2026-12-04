@@ -25,7 +25,7 @@
           <p class="property-card__location">${p.locality} <span>·</span> Traslasierra</p>
           <h3>${p.title}</h3><p class="property-card__detail">${p.detail}</p>
           <div class="property-card__facts"><span>${p.area}</span><span>${p.operation}</span></div>
-          <div class="property-card__bottom"><strong>${p.price}</strong><a href="#contacto" aria-label="Consultar por ${p.title}">Consultar ↗</a></div>
+          <div class="property-card__bottom"><strong>${p.price}</strong><a href="propiedad.html?id=${p.id}" aria-label="Ver ficha de ${p.title}">Ver ficha ↗</a></div>
         </div>
       </article>`).join("");
     count.textContent = results.length === 1 ? "1 aviso de demostración" : `${results.length} avisos de demostración`;
