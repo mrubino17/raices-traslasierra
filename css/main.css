@@ -115,3 +115,43 @@
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; }
 }
+
+
+/* Regional photography — replacing abstract category artwork */
+.category-card {
+  background-color: #596b52;
+  background-position: center;
+  background-size: cover;
+  box-shadow: 0 18px 40px rgb(29 45 38 / 12%);
+  transition: transform 350ms ease, box-shadow 350ms ease;
+}
+.category-card::before {
+  z-index: 0;
+  background: linear-gradient(180deg, rgb(16 27 21 / 4%) 12%, rgb(16 27 21 / 18%) 42%, rgb(16 27 21 / 78%) 100%);
+}
+.category-card::after { display: none; }
+.category-card > * { position: relative; z-index: 1; }
+.category-card--house {
+  background-image: url("https://commons.wikimedia.org/wiki/Special:FilePath/Hola%20villa%20las%20rosas.jpg?width=1200");
+}
+.category-card--land {
+  background-image: url("https://commons.wikimedia.org/wiki/Special:FilePath/Pampa_del_Pocho.jpg?width=1200");
+}
+.category-card--rural {
+  background-image: url("https://commons.wikimedia.org/wiki/Special:FilePath/PN_Chancan%C3%AD.jpg?width=1200");
+}
+.category-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 24px 48px rgb(29 45 38 / 18%);
+}
+.category-card__number {
+  display: inline-flex;
+  align-self: flex-start;
+  padding: .45rem .6rem;
+  background: rgb(29 45 38 / 48%);
+  backdrop-filter: blur(8px);
+}
+.category-card__bottom strong { text-shadow: 0 2px 16px rgb(0 0 0 / 20%); }
+@media (max-width: 700px) {
+  .category-card { min-height: 300px; }
+}
