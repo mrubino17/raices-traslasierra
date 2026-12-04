@@ -155,3 +155,44 @@
 @media (max-width: 700px) {
   .category-card { min-height: 300px; }
 }
+
+
+/* Searchable property catalogue */
+.catalog { padding-block: 1rem clamp(6rem, 10vw, 9rem); }
+.catalog__heading { display:flex; align-items:end; justify-content:space-between; gap:3rem; margin-bottom:2.4rem; }
+.catalog__heading h2 { max-width:10ch; margin-top:1rem; color:var(--color-forest); font:clamp(2.5rem,4.6vw,4.5rem)/1.05 var(--font-display); letter-spacing:-.04em; }
+.catalog__heading > p { max-width:22rem; margin-bottom:.35rem; color:var(--color-muted); font-size:.82rem; line-height:1.8; }
+.property-filters { display:grid; grid-template-columns:1fr 1.15fr 1.15fr 1.4fr auto; align-items:end; gap:.75rem; padding:1.25rem; background:#F0EEE6; }
+.property-filters label { display:grid; gap:.45rem; color:var(--color-forest); font-size:.68rem; font-weight:700; }
+.property-filters select,.property-filters input { width:100%; min-height:46px; padding:.7rem .75rem; border:1px solid #D5D5C9; border-radius:0; background:#FBFAF6; color:var(--color-charcoal); font:400 .78rem var(--font-body); }
+.property-filters select:focus,.property-filters input:focus { outline:2px solid var(--color-sage); outline-offset:2px; }
+.property-filters .button { min-height:46px; white-space:nowrap; border:0; cursor:pointer; }
+.property-filters__reset { grid-column:1/-1; justify-self:end; padding:.3rem 0; border:0; background:transparent; color:var(--color-muted); font:600 .7rem var(--font-body); cursor:pointer; }
+.catalog__meta { display:flex; align-items:center; justify-content:space-between; gap:1rem; margin:1.7rem 0 1rem; }
+.catalog__meta p { margin:0; color:var(--color-forest); font-size:.78rem; font-weight:700; }
+.catalog__meta span { color:var(--color-muted); font-size:.57rem; letter-spacing:.14em; }
+.property-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:1.1rem; }
+.property-card { overflow:hidden; background:#FBFAF6; box-shadow:0 12px 30px rgb(29 45 38 / 8%); transition:transform 250ms ease,box-shadow 250ms ease; }
+.property-card:hover { transform:translateY(-4px); box-shadow:0 18px 38px rgb(29 45 38 / 13%); }
+.property-card__visual { position:relative; display:flex; min-height:210px; align-items:flex-start; justify-content:space-between; gap:.5rem; padding:1rem; overflow:hidden; background-color:#82917A; }
+.property-card__visual::before,.property-card__visual::after { position:absolute; content:""; pointer-events:none; }
+.property-card__visual::before { inset:0; opacity:.9; background:linear-gradient(145deg,transparent 25%,rgb(35 61 45 / 48%) 26% 54%,transparent 55%),linear-gradient(180deg,rgb(255 255 255 / 10%),transparent 65%); }
+.property-card__visual::after { right:-10%; bottom:-42%; width:75%; height:90%; border:1px solid rgb(255 255 255 / 35%); border-radius:50%; }
+.property-card__visual--house,.property-card__visual--home,.property-card__visual--cabin { background:linear-gradient(145deg,#B6AD91,#75866F 56%,#435C48); }
+.property-card__visual--land,.property-card__visual--lot { background:linear-gradient(145deg,#C6B995,#9B9A76 45%,#61785B); }
+.property-card__visual--rural { background:linear-gradient(145deg,#B8B18E,#758565 48%,#405A43); }
+.property-card__demo,.property-card__type { position:relative; z-index:1; padding:.4rem .55rem; background:rgb(28 47 37 / 68%); color:#fff; font-size:.58rem; letter-spacing:.04em; }
+.property-card__type { background:rgb(250 248 240 / 92%); color:var(--color-forest); }
+.property-card__body { padding:1.25rem; }
+.property-card__location { margin:0 0 .6rem; color:var(--color-sage); font-size:.66rem; font-weight:700; letter-spacing:.04em; }
+.property-card__location span { padding-inline:.2rem; }
+.property-card h3 { margin:0; color:var(--color-forest); font:1.55rem/1.15 var(--font-display); font-weight:400; }
+.property-card__detail { min-height:2.5rem; margin:.65rem 0 1rem; color:var(--color-muted); font-size:.74rem; line-height:1.6; }
+.property-card__facts { display:flex; gap:1rem; padding-block:.8rem; border-top:1px solid #E5E2D8; color:var(--color-muted); font-size:.68rem; }
+.property-card__bottom { display:flex; align-items:center; justify-content:space-between; gap:.75rem; padding-top:.85rem; border-top:1px solid #E5E2D8; }
+.property-card__bottom strong { color:var(--color-forest); font-size:.8rem; }
+.property-card__bottom a { color:var(--color-forest); font-size:.72rem; font-weight:700; text-decoration:none; }
+.property-card__bottom a:hover { text-decoration:underline; }
+.catalog__empty { padding:2rem; background:#F0EEE6; color:var(--color-muted); text-align:center; font-size:.85rem; }
+@media(max-width:950px) { .property-filters { grid-template-columns:repeat(2,minmax(0,1fr)); } .property-filters .button { width:100%; } .property-grid { grid-template-columns:repeat(2,minmax(0,1fr)); } }
+@media(max-width:700px) { .catalog__heading { align-items:flex-start; flex-direction:column; gap:1rem; } .catalog__heading h2 { max-width:12ch; } .property-filters { grid-template-columns:1fr; padding:1rem; } .property-filters__reset { grid-column:auto; } .property-grid { grid-template-columns:1fr; } .property-card__visual { min-height:230px; } .catalog__meta { align-items:flex-start; flex-direction:column; } }
