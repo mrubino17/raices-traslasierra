@@ -132,13 +132,13 @@
 .category-card::after { display: none; }
 .category-card > * { position: relative; z-index: 1; }
 .category-card--house {
-  background-image: url("https://commons.wikimedia.org/wiki/Special:FilePath/Hola%20villa%20las%20rosas.jpg?width=1200");
+  background-image: url("https://upload.wikimedia.org/wikipedia/commons/0/02/La_Aguada.jpg");
 }
 .category-card--land {
-  background-image: url("https://commons.wikimedia.org/wiki/Special:FilePath/Pampa_del_Pocho.jpg?width=1200");
+  background-image: url("https://upload.wikimedia.org/wikipedia/commons/c/cd/Pampa_del_Pocho.jpg");
 }
 .category-card--rural {
-  background-image: url("https://commons.wikimedia.org/wiki/Special:FilePath/PN_Chancan%C3%AD.jpg?width=1200");
+  background-image: url("https://upload.wikimedia.org/wikipedia/commons/1/1e/ValleTraslasierra.jpg");
 }
 .category-card:hover {
   transform: translateY(-5px);
