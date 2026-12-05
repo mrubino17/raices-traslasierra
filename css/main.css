@@ -239,3 +239,83 @@
 .detail-not-found h1 { margin:1rem 0 2rem; color:var(--color-forest); font:clamp(2.5rem,5vw,4rem) var(--font-display); font-weight:400; }
 @media(max-width:800px) { .detail-hero,.detail-information { grid-template-columns:1fr; } .detail-hero__visual { min-height:330px; } .detail-hero__summary { padding:2rem; } .detail-contact { align-items:flex-start; flex-direction:column; } }
 @media(max-width:520px) { .detail-page__top { align-items:flex-start; flex-direction:column; } .detail-features { grid-template-columns:1fr; } .detail-specs { padding:1.1rem; } .detail-specs dl div { gap:.6rem; } }
+
+
+/* Photography-led property cards and detail views */
+.property-card__visual {
+  position:relative;
+  display:flex;
+  min-height:230px;
+  align-items:flex-start;
+  justify-content:space-between;
+  gap:.5rem;
+  padding:1rem;
+  overflow:hidden;
+  background:#78866f;
+}
+.property-card__visual img,
+.detail-hero__visual img {
+  position:absolute;
+  inset:0;
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  object-position:center;
+}
+.property-card__visual::before,
+.detail-hero__visual::before {
+  position:absolute;
+  z-index:1;
+  inset:0;
+  content:"";
+  background:linear-gradient(180deg,rgb(18 31 24 / 30%) 0%,transparent 34%,rgb(18 31 24 / 8%) 100%);
+  pointer-events:none;
+}
+.property-card__visual::after,
+.detail-hero__visual::after { display:none; }
+.property-card__demo,
+.property-card__type,
+.detail-hero__counter {
+  position:relative;
+  z-index:2;
+}
+.property-card__demo {
+  max-width:75%;
+  background:rgb(28 47 37 / 78%);
+  color:#fff;
+  font-size:.58rem;
+  letter-spacing:.035em;
+  line-height:1.4;
+}
+.property-card__type {
+  background:rgb(250 248 240 / 94%);
+}
+.property-card__visual img { transition:transform 600ms ease; }
+.property-card:hover .property-card__visual img { transform:scale(1.045); }
+.detail-hero__visual {
+  position:relative;
+  min-height:480px;
+  padding:1.25rem;
+  overflow:hidden;
+  background:#78866f;
+}
+.detail-hero__visual .property-card__demo {
+  display:inline-block;
+  max-width:80%;
+  padding:.55rem .7rem;
+  background:rgb(28 47 37 / 82%);
+  color:#fff;
+  font-size:.68rem;
+  line-height:1.45;
+}
+.detail-hero__counter {
+  align-self:flex-end;
+  padding:.45rem .6rem;
+  background:rgb(28 47 37 / 72%);
+  color:#fff;
+  font-size:.55rem;
+  letter-spacing:.1em;
+}
+@media(max-width:800px) {
+  .detail-hero__visual { min-height:340px; }
+}
