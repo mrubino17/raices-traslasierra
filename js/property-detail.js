@@ -18,9 +18,10 @@
   const operationLabel = property.operation === "Venta" ? "En venta · Demo" : "En alquiler · Demo";
   target.innerHTML = `
     <section class="detail-hero">
-      <div class="detail-hero__visual detail-hero__visual--${property.tone}">
-        <span class="property-card__demo">Imagen ilustrativa · Sin fotografía real</span>
-        <span class="detail-hero__counter">01 / 01</span>
+      <div class="detail-hero__visual">
+        <img src="${property.image}" alt="${property.imageAlt}" fetchpriority="high">
+        <span class="property-card__demo">Imagen de referencia · No es esta propiedad</span>
+        <span class="detail-hero__counter">FOTO DE REFERENCIA</span>
       </div>
       <div class="detail-hero__summary">
         <p class="property-card__location">${property.locality} · Traslasierra, Córdoba</p>
