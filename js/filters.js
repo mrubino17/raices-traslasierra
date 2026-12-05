@@ -18,8 +18,9 @@
     });
     grid.innerHTML = results.map((p) => `
       <article class="property-card">
-        <div class="property-card__visual property-card__visual--${p.tone}">
-          <span class="property-card__demo">Aviso ilustrativo</span><span class="property-card__type">${p.type === "Campo" ? "Campo y chacra" : p.type}</span>
+        <div class="property-card__visual">
+          <img src="${p.image}" alt="${p.imageAlt}" loading="lazy" decoding="async">
+          <span class="property-card__demo">Imagen de referencia</span><span class="property-card__type">${p.type === "Campo" ? "Campo y chacra" : p.type}</span>
         </div>
         <div class="property-card__body">
           <p class="property-card__location">${p.locality} <span>·</span> Traslasierra</p>
