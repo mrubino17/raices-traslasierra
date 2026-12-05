@@ -20,12 +20,12 @@
       <article class="property-card">
         <div class="property-card__visual">
           <img src="${p.image}" alt="${p.imageAlt}" loading="lazy" decoding="async">
-          <span class="property-card__demo">Imagen de referencia</span><span class="property-card__type">${p.type === "Campo" ? "Campo y chacra" : p.type}</span>
+          <span class="property-card__demo">Imagen de referencia</span><span class="property-card__type">${p.operation}</span>
         </div>
         <div class="property-card__body">
           <p class="property-card__location">${p.locality} <span>·</span> Traslasierra</p>
           <h3>${p.title}</h3><p class="property-card__detail">${p.detail}</p>
-          <div class="property-card__facts"><span>${p.area}</span><span>${p.operation}</span></div>
+          <div class="property-card__facts"><span><small>SUPERFICIE</small>${p.area}</span><span><small>OPERACIÓN</small>${p.operation}</span></div>
           <div class="property-card__bottom"><strong>${p.price}</strong><a href="propiedad.html?id=${p.id}" aria-label="Ver ficha de ${p.title}">Ver ficha ↗</a></div>
         </div>
       </article>`).join("");
