@@ -319,3 +319,39 @@
 @media(max-width:800px) {
   .detail-hero__visual { min-height:340px; }
 }
+
+/* Property detail: gallery, key facts and contact */
+.detail-hero { grid-template-columns:minmax(0,1.12fr) minmax(320px,.88fr); align-items:stretch; }
+.detail-gallery { min-width:0; padding:1rem; background:#E9E6DB; }
+.detail-hero__visual { min-height:420px; }
+.detail-gallery__thumbs { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:.65rem; margin-top:.65rem; }
+.detail-gallery__thumb { position:relative; height:92px; padding:0; overflow:hidden; border:2px solid transparent; background:#d5d2c7; cursor:pointer; }
+.detail-gallery__thumb img { width:100%; height:100%; object-fit:cover; transition:transform .3s ease; }
+.detail-gallery__thumb:hover img { transform:scale(1.05); }
+.detail-gallery__thumb.is-active { border-color:var(--color-forest); }
+.detail-gallery__thumb:focus-visible { outline:2px solid var(--color-forest); outline-offset:3px; }
+.detail-gallery__caption { margin:.65rem 0 0; color:var(--color-muted); font-size:.62rem; line-height:1.5; }
+.detail-hero__summary { padding:clamp(2rem,4vw,3.5rem); }
+.detail-whatsapp { display:inline-flex; margin-top:1.5rem; text-decoration:none; }
+.detail-hero__helper { display:block; max-width:19rem; margin-top:.7rem; color:var(--color-muted); font-size:.62rem; line-height:1.55; }
+.detail-highlights { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); margin-top:1.2rem; padding:1.5rem 1.8rem; background:#F0EEE6; }
+.detail-highlights > div { display:flex; flex-direction:column; gap:.45rem; padding-inline:1rem; border-right:1px solid #d8d5ca; }
+.detail-highlights > div:first-child { padding-left:0; }
+.detail-highlights > div:last-child { border:0; }
+.detail-highlights span { color:var(--color-muted); font-size:.56rem; letter-spacing:.1em; }
+.detail-highlights strong { color:var(--color-forest); font:1.2rem var(--font-display); font-weight:400; }
+.detail-information { padding-top:clamp(3rem,6vw,5rem); }
+@media(max-width:800px) {
+  .detail-hero { grid-template-columns:1fr; }
+  .detail-hero__visual { min-height:340px; }
+  .detail-highlights { grid-template-columns:repeat(2,minmax(0,1fr)); gap:1.2rem 0; }
+  .detail-highlights > div:nth-child(2) { border:0; }
+  .detail-highlights > div:nth-child(3) { padding-left:0; }
+}
+@media(max-width:520px) {
+  .detail-gallery { padding:.65rem; }
+  .detail-gallery__thumb { height:72px; }
+  .detail-highlights { padding:1.2rem .8rem; }
+  .detail-highlights > div { padding-inline:.7rem; }
+  .detail-highlights strong { font-size:1rem; }
+}
